@@ -1,0 +1,7 @@
+{
+  "version": "1.2.0",
+  "date": "2026-12-29",
+  "zipFile": "KQBE-v1.2.0-AutoCAD.zip",
+  "downloadUrl": "",
+  "notes": "- Thêm tính năng Tự động cập nhật 1 chạm (nút \"Cập nhật phần mềm\" ngay trong hộp thoại TKBE, lệnh TKBE_UPDATE và mục trên trình đơn KQBE), kết nối cố định kênh chính thức github.com/TLU-NuNu/KQBE, hỗ trợ cả AutoCAD 2007 và AutoCAD 2020-2024.\n- Sửa toàn bộ lỗi hiển thị phát hiện trên bản vẽ thực tế: tự động khớp cao độ đáy bể theo địa hình tự nhiên, sửa căn lề chữ DBText, sửa Wipeout ở tọa độ lớn VN-2000 (ẩn viền khung che), tự cân tỷ lệ Hatch theo hệ Metric/Inches, tách Trắc dọc/Cắt ngang/Chi tiết hoàn toàn khỏi khung bình đồ, bật sẵn và khóa toàn bộ Viewport A3 trên lớp không in KQBE_VP."
+}
