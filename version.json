@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "date": "2026-12-29",
-  "zipFile": "KQBE-v1.3.0-AutoCAD.zip",
+  "zipFile": "KQBE-v1.3.1-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "- Tự động dựng mô hình lưới tam giác địa hình TIN chuẩn (ràng buộc đường gãy đồng mức + cắt tam giác mép dài) và hiển thị lưới 3D trực tiếp trong AutoCAD trên lớp KQBE_TIN (không in, bật/tắt 1 chạm).\n- Cho phép chọn hướng ống cấp nước vào và hướng ống dẫn nước ra (chọn trực tiếp 2 điểm trên CAD hoặc nhập góc độ), tự động bố trí hố van, mũi tên dòng chảy và nhãn ống đúng hướng trên Mặt bằng.\n- Bổ sung bộ Tự động bố trí tối ưu toàn bộ vùng địa hình theo tiêu chuẩn Việt Nam (TCVN 33:2006, TCVN 13606:2023, TCVN 4447:2012): quét toàn mô hình TIN để tìm tọa độ, góc xoay và cao độ đáy bể có khối lượng đào đắp nhỏ nhất, 100% đáy nằm trên nền đất nguyên thổ, tự chảy tốt và ổn định mái dốc.\n- Bổ sung khung Hình minh họa kỹ thuật chi tiết trực quan ngay cạnh các ô nhập liệu (tự động đổi tỷ lệ theo kích thước thực và tô sáng màu vàng cam đúng thông số đang trỏ chuột/nhập), kèm bản đồ màu cao độ TIN hiển thị 6 phương án bố trí tối ưu."
+  "notes": "- Sửa dứt điểm lỗi cập nhật xong tắt mở lại AutoCAD 2020-2024 vẫn nạp bản cũ: cố định AppName=\"KQBE\" trong PackageContents.xml, tự động xóa sạch các khóa Registry cũ (Applications\\KQBE_V*), chỉ xóa các DLL có phiên bản thấp hơn và tự động dọn DLL cũ ngay sau khi đóng AutoCAD (tương thích ngược kể cả khi nâng cấp trực tiếp từ v1.2.0 / v1.2.1).\n- Tự động dựng mô hình lưới tam giác địa hình TIN chuẩn (ràng buộc đường gãy đồng mức + cắt tam giác mép dài) và hiển thị lưới 3D trực tiếp trong AutoCAD trên lớp KQBE_TIN (không in, bật/tắt 1 chạm).\n- Cho phép chọn hướng ống cấp nước vào & hướng ống dẫn nước ra (chọn 2 điểm trên CAD hoặc nhập góc độ) và tự động bố trí vị trí bể tối ưu toàn địa hình ít đào đắp nhất đạt 6 điều kiện TCVN (TCVN 33:2006, TCVN 13606:2023, TCVN 4447:2012).\n- Bổ sung khung Hình minh họa kỹ thuật chi tiết động ngay cạnh ô nhập liệu + bản đồ màu cao độ TIN hiển thị 6 phương án tối ưu."
 }
