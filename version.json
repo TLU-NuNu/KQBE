@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "date": "2026-12-29",
-  "zipFile": "KQBE-v1.2.0-AutoCAD.zip",
+  "zipFile": "KQBE-v1.3.0-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "- Thêm tính năng Tự động cập nhật 1 chạm (nút \"Cập nhật phần mềm\" ngay trong hộp thoại TKBE, lệnh TKBE_UPDATE và mục trên trình đơn KQBE), kết nối cố định kênh chính thức github.com/TLU-NuNu/KQBE, hỗ trợ cả AutoCAD 2007 và AutoCAD 2020-2024.\n- Sửa toàn bộ lỗi hiển thị phát hiện trên bản vẽ thực tế: tự động khớp cao độ đáy bể theo địa hình tự nhiên, sửa căn lề chữ DBText, sửa Wipeout ở tọa độ lớn VN-2000 (ẩn viền khung che), tự cân tỷ lệ Hatch theo hệ Metric/Inches, tách Trắc dọc/Cắt ngang/Chi tiết hoàn toàn khỏi khung bình đồ, bật sẵn và khóa toàn bộ Viewport A3 trên lớp không in KQBE_VP."
+  "notes": "- Tự động dựng mô hình lưới tam giác địa hình TIN chuẩn (ràng buộc đường gãy đồng mức + cắt tam giác mép dài) và hiển thị lưới 3D trực tiếp trong AutoCAD trên lớp KQBE_TIN (không in, bật/tắt 1 chạm).\n- Cho phép chọn hướng ống cấp nước vào và hướng ống dẫn nước ra (chọn trực tiếp 2 điểm trên CAD hoặc nhập góc độ), tự động bố trí hố van, mũi tên dòng chảy và nhãn ống đúng hướng trên Mặt bằng.\n- Bổ sung bộ Tự động bố trí tối ưu toàn bộ vùng địa hình theo tiêu chuẩn Việt Nam (TCVN 33:2006, TCVN 13606:2023, TCVN 4447:2012): quét toàn mô hình TIN để tìm tọa độ, góc xoay và cao độ đáy bể có khối lượng đào đắp nhỏ nhất, 100% đáy nằm trên nền đất nguyên thổ, tự chảy tốt và ổn định mái dốc.\n- Bổ sung khung Hình minh họa kỹ thuật chi tiết trực quan ngay cạnh các ô nhập liệu (tự động đổi tỷ lệ theo kích thước thực và tô sáng màu vàng cam đúng thông số đang trỏ chuột/nhập), kèm bản đồ màu cao độ TIN hiển thị 6 phương án bố trí tối ưu."
 }
